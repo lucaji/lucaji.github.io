@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>SyntoniaRituals Kids on Milletgrain</title>
+		<link>http://localhost:1313/syntonia-rituals/kids/</link>
+		<description>Recent content in SyntoniaRituals Kids on Milletgrain</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>© 2013–2026 Luca Cipressi. Content licensed under CC BY-NC 4.0 unless otherwise stated.</copyright>
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/syntonia-rituals/kids/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>SyntoniaRituals Kids Support</title>
+				<link>http://localhost:1313/syntonia-rituals/kids/support/</link>
+				<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/syntonia-rituals/kids/support/</guid>
+				<description>&lt;p&gt;For help with SyntoniaRituals Kids, a grown-up can email the developer at &lt;a href=&#34;mailto:lucaji.milletgrain@gmail.com&#34; rel=&#34;&#34;&gt;lucaji.milletgrain@gmail.com&lt;/a&gt;&#xA;.&lt;/p&gt;&#xA;&lt;p&gt;Describe what happened in plain text. For a technical problem, include the device model, operating system version, and any message the app showed. Please leave out children&amp;rsquo;s names, ages, photos and recordings. Messages containing copies of documents, including IDs or receipts, are discarded. &lt;a href=&#34;http://localhost:1313/syntonia-rituals/kids/privacy/#support-email&#34; rel=&#34;&#34;&gt;How support email is handled&lt;/a&gt;&#xA;&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-can-we-get-started&#34;&gt;How can we get started?&lt;/h2&gt;&#xA;&lt;p&gt;Start with the device volume low. Tap the bowl once and let it ring, then trace a circle around its rim to keep the sound going. A second player can tap any of the six handpan fields at the same time. While either instrument is sounding, tap the highlighted pinching hand to quiet both.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SyntoniaRituals Kids Privacy Policy</title>
+				<link>http://localhost:1313/syntonia-rituals/kids/privacy/</link>
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/syntonia-rituals/kids/privacy/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Effective date: 1 December 2026&lt;/strong&gt;&lt;br&gt;&#xA;&lt;strong&gt;Applies to: SyntoniaRituals Kids on iPhone, iPad and Android&lt;/strong&gt;*&lt;/p&gt;&#xA;&lt;h2 id=&#34;for-children&#34;&gt;For children&lt;/h2&gt;&#xA;&lt;p&gt;Tap a bowl or the handpan to make music. You do not have to tell us your name, send us a picture or make an account. The sounds are made on your device. We cannot hear you play. If you need help, ask a grown-up.&lt;/p&gt;&#xA;&lt;h2 id=&#34;playing-on-iphone-or-ipad&#34;&gt;Playing on your device&lt;/h2&gt;&#xA;&lt;p&gt;The app makes sound on your device. It does not use the microphone, record or upload your playing, or ask for your location, photos or contacts. Your choices of bowl, handpan sound and playing mode last only for the current session. The app saves no playing history or preferences for backup. There are no accounts in the app, ads, tracking, analytics, chat or developer-operated cloud service.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

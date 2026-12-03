@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>mTipi on Milletgrain</title>
+		<link>http://localhost:1313/mtipi/</link>
+		<description>Recent content in mTipi on Milletgrain</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+			<copyright>© 2013–2026 Luca Cipressi. Content licensed under CC BY-NC 4.0 unless otherwise stated.</copyright>
+		
+		
+			<lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/mtipi/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>mTipi Privacy Policy</title>
+				<link>http://localhost:1313/mtipi/privacy/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/mtipi/privacy/</guid>
+				<description>How mTipi handles your files and the information it keeps locally on your Mac.</description>
+			</item>
+			<item>
+				<title>mTipi Support</title>
+				<link>http://localhost:1313/mtipi/support/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/mtipi/support/</guid>
+				<description>Connection help, file-transfer instructions and support for mTipi on macOS.</description>
+			</item>
+	</channel>
+</rss>
